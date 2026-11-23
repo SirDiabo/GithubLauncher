@@ -3,10 +3,39 @@
 [![.NET 9](https://img.shields.io/badge/.NET-9-512BD4)](https://dotnet.microsoft.com/)
 [![License](https://img.shields.io/github/license/SirDiabo/GithubLauncher)](https://github.com/SirDiabo/GithubLauncher/blob/main/LICENSE)
 
+> # Archived
+>
+> This launcher received its last release on June 26th, 2026.
+>
+> I originally started this project with a much more limited scope in mind. Over time, however, I found myself increasingly exhausted by the effort required to keep the app list up to date. I've also been working on several other projects in parallel, leaving me with less and less time to dedicate to this one.
+>
+> Because of this, I've decided to officially archive the project. **No further updates or maintenance are planned.**
+>
+> #### Looking for an alternative?
+>
+> ### [Quiver Launcher](https://github.com/tgeorgiadis/quiver-launcher) by tgeorgiadis
+>
+> Quiver Launcher was originally forked from this project and has since received continuous updates and maintenance. It's a great alternative if you enjoyed using GitHub Launcher, and one I personally recommend.
+>
+> #### Thank you!
+>
+> I genuinely appreciate all the feedback, support, and coverage this project has received from people across the internet, including [Video Game Esoterica](https://www.youtube.com/@VideoGameEsoterica) and many others.
+>
+> When I first started making this launcher, I never imagined it would receive this much attention. Seeing people use, enjoy, and talk about something I made has been an incredible experience. It's also been a little nerve-racking at times!
+>
+> Thank you to everyone who contributed, reported issues, shared the project, or simply used it.
+>
+> #### My current priorities
+>
+> I'm currently working on [SCP: Broken God](https://store.steampowered.com/app/2193200/SCP_Broken_God/) and developing my own game engine, [StarEngine](https://github.com/SirDiabo/StarEngine).
+>
+> If you'd like to support these projects or anything I work on in the future, feel free to visit [my Ko-fi page](https://ko-fi.com/sirdiabo).
+
+
 >## Important
 >### Migration from N64RecompLauncher to GithubLauncher
 >
->This software was previously knows as the "N64Recomp Launcher", but this had to be changed due to continued requests by the N64Recomp Tool Developers. If you are interested in a version of the launcher that is primarily for N64 Recompiled Games, then check out [this version](https://github.com/SirDiabo/GithubLauncher/releases/tag/v1.70).
+>This software was previously known as the "N64Recomp Launcher", but this had to be changed due to continued requests by the N64Recomp Tool Developers. If you are interested in a version of the launcher that is primarily for N64 Recompiled Games, then check out [this version](https://github.com/SirDiabo/GithubLauncher/releases/tag/v1.70).
 >You can then go into the `update_check.json` and change the year in `LastCheckTime` to something like `9999` to disable self-updates.
 >
 >If you have an old version, and wish to update to the newer ones, you will have to update manually by dragging the new files into your launcher folder. You can then delete all files with "N64Recomp" in their names.
@@ -87,5 +116,5 @@ Each app entry requires the following properties:
 ## Support
 
 If you encounter any issues or have questions:
-- [Open an issue](https://github.com/SirDiabo/GithubLauncher/issues)
-- Check existing issues for solutions
+- Since this project is archived, issues may no longer receive a response. Existing issues remain available for reference.
+- Existing issues may contain solutions to common problems.
